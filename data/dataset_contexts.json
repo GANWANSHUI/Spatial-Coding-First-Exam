@@ -1,0 +1,72 @@
+{
+  "kitti2015": {
+    "version": "dataset-context-v1",
+    "dataset": "KITTI 2015",
+    "domain": "driving",
+    "description": "Reconstruct the visible driving scene: road surfaces, surrounding structures and traffic participants observed in the target image.",
+    "label_rules": "Use the supplied KITTI train IDs. IDs 0 through 18 are evaluated classes. ID 0 means road, not unlabelled or generic background. ID 255 means ignore/unlabelled; use the appropriate semantic class for identifiable geometry.",
+    "ignore_ids": [
+      255
+    ],
+    "background_ids": []
+  },
+  "nuscenes": {
+    "version": "dataset-context-v1",
+    "dataset": "nuScenes benchmark20 nuscenes16 v1",
+    "domain": "driving",
+    "description": "Reconstruct the visible driving scene: road surfaces, surrounding structures and traffic participants observed in the target image.",
+    "label_rules": "Use the supplied nuScenes 16-class semantic IDs 1 through 16. ID 0 is ignore/unlabelled, not road. Use ID 11 for driveable_surface and appropriate supplied semantic IDs for identifiable geometry.",
+    "ignore_ids": [
+      0
+    ],
+    "background_ids": []
+  },
+  "scannet": {
+    "version": "dataset-context-v1",
+    "dataset": "ScanNet val20",
+    "domain": "room",
+    "description": "Reconstruct the visible indoor scene: room surfaces, furniture and other objects observed in the target image.",
+    "label_rules": "Use the supplied ScanNet continuous IDs. IDs 1 through 20 are evaluated classes. ID 0 means unlabelled/ignore, not a floor or wall class; use the appropriate semantic class for identifiable geometry.",
+    "ignore_ids": [
+      0
+    ],
+    "background_ids": []
+  },
+  "scannetpp": {
+    "version": "dataset-context-v1",
+    "dataset": "ScanNet++ benchmark20 scannet20 v1",
+    "domain": "room",
+    "description": "Reconstruct the visible indoor scene: room surfaces, furniture and other objects observed in the target image.",
+    "label_rules": "Use the supplied ScanNet continuous IDs 1 through 20. ID 0 is unlabelled/ignore, not a floor or wall class; use the appropriate semantic class for identifiable geometry.",
+    "ignore_ids": [
+      0
+    ],
+    "background_ids": []
+  },
+  "ycb": {
+    "version": "tabletop-shared-semantic-v1",
+    "dataset": "YCB tabletop20 shared semantic v1",
+    "domain": "tabletop",
+    "description": "Reconstruct the visible tabletop scene: objects, supporting surfaces and surrounding background observed in the target image.",
+    "label_rules": "Use the supplied shared semantic class IDs 0 through 47 for both YCB and GraspNet. These are semantic categories, not original dataset object identities. ID 0 is evaluated background, including the table and other non-target surfaces. There is no separate table class. ID 255 is ignore/unlabelled. Infer object geometry from the supplied images rather than loading object assets.",
+    "ignore_ids": [
+      255
+    ],
+    "background_ids": [
+      0
+    ]
+  },
+  "graspnet": {
+    "version": "tabletop-shared-semantic-v1",
+    "dataset": "GraspNet tabletop20 shared semantic v1",
+    "domain": "tabletop",
+    "description": "Reconstruct the visible tabletop scene: objects, supporting surfaces and surrounding background observed in the target image.",
+    "label_rules": "Use the supplied shared semantic class IDs 0 through 47 for both YCB and GraspNet. These are semantic categories, not original dataset object identities. ID 0 is evaluated background, including the table and other non-target surfaces. There is no separate table class. ID 255 is ignore/unlabelled. Infer object geometry from the supplied images rather than loading object assets.",
+    "ignore_ids": [
+      255
+    ],
+    "background_ids": [
+      0
+    ]
+  }
+}

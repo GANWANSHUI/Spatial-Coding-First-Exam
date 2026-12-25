@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="106" height="34" viewBox="0 0 106 34" role="img" aria-label="Tutorial">
+  <title>Tutorial</title>
+  <rect width="106" height="34" rx="7" fill="#25557d"/>
+  <g transform="translate(12 8)" fill="none" stroke="white" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3.5c2.5-.8 5-.5 7 1 2-1.5 4.5-1.8 7-1v11c-2.5-.8-5-.5-7 1-2-1.5-4.5-1.8-7-1zM9 5v10"/></g>
+  <text x="38" y="22" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="600" fill="white">Tutorial</text>
+</svg>

@@ -1,0 +1,111 @@
+{
+  "dataset_context": {
+    "version": "dataset-context-v1",
+    "dataset": "ScanNet++ benchmark20 scannet20 v1",
+    "domain": "room",
+    "description": "Reconstruct the visible indoor scene: room surfaces, furniture and other objects observed in the target image.",
+    "label_rules": "Use the supplied ScanNet continuous IDs 1 through 20. ID 0 is unlabelled/ignore, not a floor or wall class; use the appropriate semantic class for identifiable geometry.",
+    "ignore_ids": [
+      0
+    ],
+    "background_ids": []
+  },
+  "coordinate_system": "OpenCV target camera coordinates; metres",
+  "classes": [
+    {
+      "id": 0,
+      "name": "unlabeled"
+    },
+    {
+      "id": 1,
+      "name": "wall"
+    },
+    {
+      "id": 2,
+      "name": "floor"
+    },
+    {
+      "id": 3,
+      "name": "cabinet"
+    },
+    {
+      "id": 4,
+      "name": "bed"
+    },
+    {
+      "id": 5,
+      "name": "chair"
+    },
+    {
+      "id": 6,
+      "name": "sofa"
+    },
+    {
+      "id": 7,
+      "name": "table"
+    },
+    {
+      "id": 8,
+      "name": "door"
+    },
+    {
+      "id": 9,
+      "name": "window"
+    },
+    {
+      "id": 10,
+      "name": "bookshelf"
+    },
+    {
+      "id": 11,
+      "name": "picture"
+    },
+    {
+      "id": 12,
+      "name": "counter"
+    },
+    {
+      "id": 13,
+      "name": "desk"
+    },
+    {
+      "id": 14,
+      "name": "curtain"
+    },
+    {
+      "id": 15,
+      "name": "refrigerator"
+    },
+    {
+      "id": 16,
+      "name": "shower curtain"
+    },
+    {
+      "id": 17,
+      "name": "toilet"
+    },
+    {
+      "id": 18,
+      "name": "sink"
+    },
+    {
+      "id": 19,
+      "name": "bathtub"
+    },
+    {
+      "id": 20,
+      "name": "other furniture"
+    }
+  ],
+  "views": [
+    {
+      "index": 0,
+      "target": true,
+      "image_size": [
+        960,
+        720
+      ],
+      "rgb": "inputs/scannetpp/07ff1c45bb/rgb/0.jpg"
+    }
+  ]
+}

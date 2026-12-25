@@ -1,0 +1,20 @@
+.venv/
+__pycache__/
+outputs/
+local-data/
+.env
+.env.*
+!.env.example
+*.pem
+api*.txt
+*api_key*.txt
+scfe-run.*/
+benchmark120_v1/
+*.zip
+*.blend
+*.blend1
+*.log
+.pytest_cache/
+# Private reference image and internal test notes stay local.
+/docs/room-input.webp
+/docs/Release-test-20261211.md

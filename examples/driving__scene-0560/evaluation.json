@@ -1,0 +1,11 @@
+{
+  "rgb": "inputs/nuscenes/scene-0560/rgb/0.jpg",
+  "depth": "evaluation/nuscenes/scene-0560/depth_m.npy",
+  "semantic": "evaluation/nuscenes/scene-0560/semantic_nuscenes16.png",
+  "depth_valid": "evaluation/nuscenes/scene-0560/depth_valid.png",
+  "semantic_valid": "evaluation/nuscenes/scene-0560/semantic_nuscenes16_valid.png",
+  "semantic_ignore_ids": [
+    0
+  ],
+  "semantic_version": "nuscenes-benchmark-handoff-v1"
+}

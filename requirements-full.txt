@@ -1,0 +1,9 @@
+-r requirements.txt
+scipy>=1.10,<2
+torch==2.7.0
+torchvision==0.22.0
+lpips==0.1.4
+openai-clip==1.0.1
+# openai-clip imports pkg_resources.packaging at runtime.
+setuptools==79.0.1
+ftfy==6.3.1

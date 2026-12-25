@@ -1,0 +1,11 @@
+{
+  "rgb": "inputs/graspnet/graspnet_scene_0136/rgb/0.png",
+  "depth": "evaluation/graspnet/graspnet_scene_0136/depth_m.npy",
+  "semantic": "evaluation/graspnet/graspnet_scene_0136/semantic_tabletop48.png",
+  "depth_valid": "evaluation/graspnet/graspnet_scene_0136/depth_valid.png",
+  "semantic_valid": "evaluation/graspnet/graspnet_scene_0136/semantic_tabletop48_valid.png",
+  "semantic_ignore_ids": [
+    255
+  ],
+  "semantic_version": "tabletop-shared-semantic-v1"
+}

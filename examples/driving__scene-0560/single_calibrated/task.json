@@ -1,0 +1,138 @@
+{
+  "dataset_context": {
+    "version": "dataset-context-v1",
+    "dataset": "nuScenes benchmark20 nuscenes16 v1",
+    "domain": "driving",
+    "description": "Reconstruct the visible driving scene: road surfaces, surrounding structures and traffic participants observed in the target image.",
+    "label_rules": "Use the supplied nuScenes 16-class semantic IDs 1 through 16. ID 0 is ignore/unlabelled, not road. Use ID 11 for driveable_surface and appropriate supplied semantic IDs for identifiable geometry.",
+    "ignore_ids": [
+      0
+    ],
+    "background_ids": []
+  },
+  "coordinate_system": "OpenCV target camera coordinates; metres",
+  "classes": [
+    {
+      "id": 0,
+      "name": "ignore"
+    },
+    {
+      "id": 1,
+      "name": "barrier"
+    },
+    {
+      "id": 2,
+      "name": "bicycle"
+    },
+    {
+      "id": 3,
+      "name": "bus"
+    },
+    {
+      "id": 4,
+      "name": "car"
+    },
+    {
+      "id": 5,
+      "name": "construction_vehicle"
+    },
+    {
+      "id": 6,
+      "name": "motorcycle"
+    },
+    {
+      "id": 7,
+      "name": "pedestrian"
+    },
+    {
+      "id": 8,
+      "name": "traffic_cone"
+    },
+    {
+      "id": 9,
+      "name": "trailer"
+    },
+    {
+      "id": 10,
+      "name": "truck"
+    },
+    {
+      "id": 11,
+      "name": "driveable_surface"
+    },
+    {
+      "id": 12,
+      "name": "other_flat"
+    },
+    {
+      "id": 13,
+      "name": "sidewalk"
+    },
+    {
+      "id": 14,
+      "name": "terrain"
+    },
+    {
+      "id": 15,
+      "name": "manmade"
+    },
+    {
+      "id": 16,
+      "name": "vegetation"
+    }
+  ],
+  "views": [
+    {
+      "index": 0,
+      "target": true,
+      "image_size": [
+        1600,
+        900
+      ],
+      "K_rgb": [
+        [
+          1252.8131021185304,
+          0.0,
+          826.588114781398
+        ],
+        [
+          0.0,
+          1252.8131021185304,
+          469.9846626224581
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "T_target_from_camera": [
+        [
+          1.0,
+          4.117973729775008e-18,
+          1.0033503036877459e-16,
+          5.684341886080802e-14
+        ],
+        [
+          3.238774706407603e-18,
+          1.0,
+          4.389672537895598e-19,
+          -3.552713678800501e-15
+        ],
+        [
+          4.589238660130265e-17,
+          -3.2357921862593625e-19,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "rgb": "inputs/nuscenes/scene-0560/rgb/0.jpg"
+    }
+  ]
+}

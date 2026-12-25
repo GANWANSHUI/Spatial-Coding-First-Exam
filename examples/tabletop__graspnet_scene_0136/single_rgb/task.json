@@ -1,0 +1,221 @@
+{
+  "dataset_context": {
+    "version": "tabletop-shared-semantic-v1",
+    "dataset": "GraspNet tabletop20 shared semantic v1",
+    "domain": "tabletop",
+    "description": "Reconstruct the visible tabletop scene: objects, supporting surfaces and surrounding background observed in the target image.",
+    "label_rules": "Use the supplied shared semantic class IDs 0 through 47 for both YCB and GraspNet. These are semantic categories, not original dataset object identities. ID 0 is evaluated background, including the table and other non-target surfaces. There is no separate table class. ID 255 is ignore/unlabelled. Infer object geometry from the supplied images rather than loading object assets.",
+    "ignore_ids": [
+      255
+    ],
+    "background_ids": [
+      0
+    ]
+  },
+  "coordinate_system": "OpenCV target camera coordinates; metres",
+  "classes": [
+    {
+      "id": 0,
+      "name": "background"
+    },
+    {
+      "id": 1,
+      "name": "apple"
+    },
+    {
+      "id": 2,
+      "name": "ball"
+    },
+    {
+      "id": 3,
+      "name": "banana"
+    },
+    {
+      "id": 4,
+      "name": "block"
+    },
+    {
+      "id": 5,
+      "name": "bolt"
+    },
+    {
+      "id": 6,
+      "name": "bottle"
+    },
+    {
+      "id": 7,
+      "name": "bowl"
+    },
+    {
+      "id": 8,
+      "name": "box"
+    },
+    {
+      "id": 9,
+      "name": "camel"
+    },
+    {
+      "id": 10,
+      "name": "can"
+    },
+    {
+      "id": 11,
+      "name": "cap"
+    },
+    {
+      "id": 12,
+      "name": "clamp"
+    },
+    {
+      "id": 13,
+      "name": "cup"
+    },
+    {
+      "id": 14,
+      "name": "deer"
+    },
+    {
+      "id": 15,
+      "name": "dragon"
+    },
+    {
+      "id": 16,
+      "name": "drill"
+    },
+    {
+      "id": 17,
+      "name": "elephant"
+    },
+    {
+      "id": 18,
+      "name": "giraffe"
+    },
+    {
+      "id": 19,
+      "name": "gorilla"
+    },
+    {
+      "id": 20,
+      "name": "hippopotamus"
+    },
+    {
+      "id": 21,
+      "name": "knife"
+    },
+    {
+      "id": 22,
+      "name": "lemon"
+    },
+    {
+      "id": 23,
+      "name": "lion"
+    },
+    {
+      "id": 24,
+      "name": "marker"
+    },
+    {
+      "id": 25,
+      "name": "mechanical_component"
+    },
+    {
+      "id": 26,
+      "name": "monkey"
+    },
+    {
+      "id": 27,
+      "name": "mouse"
+    },
+    {
+      "id": 28,
+      "name": "orange"
+    },
+    {
+      "id": 29,
+      "name": "padlock"
+    },
+    {
+      "id": 30,
+      "name": "peach"
+    },
+    {
+      "id": 31,
+      "name": "pear"
+    },
+    {
+      "id": 32,
+      "name": "peeler"
+    },
+    {
+      "id": 33,
+      "name": "pitcher"
+    },
+    {
+      "id": 34,
+      "name": "plate"
+    },
+    {
+      "id": 35,
+      "name": "plum"
+    },
+    {
+      "id": 36,
+      "name": "propeller"
+    },
+    {
+      "id": 37,
+      "name": "puzzle_cube"
+    },
+    {
+      "id": 38,
+      "name": "rhinoceros"
+    },
+    {
+      "id": 39,
+      "name": "scissors"
+    },
+    {
+      "id": 40,
+      "name": "screwdriver"
+    },
+    {
+      "id": 41,
+      "name": "soap"
+    },
+    {
+      "id": 42,
+      "name": "squeeze_tube"
+    },
+    {
+      "id": 43,
+      "name": "strawberry"
+    },
+    {
+      "id": 44,
+      "name": "tape"
+    },
+    {
+      "id": 45,
+      "name": "tray"
+    },
+    {
+      "id": 46,
+      "name": "vase"
+    },
+    {
+      "id": 47,
+      "name": "zebra"
+    }
+  ],
+  "views": [
+    {
+      "index": 0,
+      "target": true,
+      "image_size": [
+        1280,
+        720
+      ],
+      "rgb": "inputs/graspnet/graspnet_scene_0136/rgb/0.png"
+    }
+  ]
+}

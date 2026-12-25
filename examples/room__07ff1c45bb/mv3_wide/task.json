@@ -1,0 +1,258 @@
+{
+  "dataset_context": {
+    "version": "dataset-context-v1",
+    "dataset": "ScanNet++ benchmark20 scannet20 v1",
+    "domain": "room",
+    "description": "Reconstruct the visible indoor scene: room surfaces, furniture and other objects observed in the target image.",
+    "label_rules": "Use the supplied ScanNet continuous IDs 1 through 20. ID 0 is unlabelled/ignore, not a floor or wall class; use the appropriate semantic class for identifiable geometry.",
+    "ignore_ids": [
+      0
+    ],
+    "background_ids": []
+  },
+  "coordinate_system": "OpenCV target camera coordinates; metres",
+  "classes": [
+    {
+      "id": 0,
+      "name": "unlabeled"
+    },
+    {
+      "id": 1,
+      "name": "wall"
+    },
+    {
+      "id": 2,
+      "name": "floor"
+    },
+    {
+      "id": 3,
+      "name": "cabinet"
+    },
+    {
+      "id": 4,
+      "name": "bed"
+    },
+    {
+      "id": 5,
+      "name": "chair"
+    },
+    {
+      "id": 6,
+      "name": "sofa"
+    },
+    {
+      "id": 7,
+      "name": "table"
+    },
+    {
+      "id": 8,
+      "name": "door"
+    },
+    {
+      "id": 9,
+      "name": "window"
+    },
+    {
+      "id": 10,
+      "name": "bookshelf"
+    },
+    {
+      "id": 11,
+      "name": "picture"
+    },
+    {
+      "id": 12,
+      "name": "counter"
+    },
+    {
+      "id": 13,
+      "name": "desk"
+    },
+    {
+      "id": 14,
+      "name": "curtain"
+    },
+    {
+      "id": 15,
+      "name": "refrigerator"
+    },
+    {
+      "id": 16,
+      "name": "shower curtain"
+    },
+    {
+      "id": 17,
+      "name": "toilet"
+    },
+    {
+      "id": 18,
+      "name": "sink"
+    },
+    {
+      "id": 19,
+      "name": "bathtub"
+    },
+    {
+      "id": 20,
+      "name": "other furniture"
+    }
+  ],
+  "views": [
+    {
+      "index": 0,
+      "target": true,
+      "image_size": [
+        960,
+        720
+      ],
+      "K_rgb": [
+        [
+          717.88,
+          0.0,
+          478.808
+        ],
+        [
+          0.0,
+          719.105,
+          361.0745
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "T_target_from_camera": [
+        [
+          1.0,
+          -1.291516621094538e-17,
+          -6.604129297254611e-17,
+          4.440892098500626e-16
+        ],
+        [
+          5.614580150153641e-18,
+          1.0,
+          9.53795577185738e-19,
+          1.1102230246251565e-16
+        ],
+        [
+          -1.8566462971193726e-17,
+          -1.2739830833376257e-17,
+          1.0,
+          0.0
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "rgb": "inputs/scannetpp/07ff1c45bb/rgb/0.jpg"
+    },
+    {
+      "index": 1,
+      "target": false,
+      "image_size": [
+        960,
+        720
+      ],
+      "K_rgb": [
+        [
+          717.88,
+          0.0,
+          478.808
+        ],
+        [
+          0.0,
+          719.105,
+          361.0745
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "T_target_from_camera": [
+        [
+          0.891216806694243,
+          0.2837384824010331,
+          -0.3538715544805413,
+          -0.3711658708143508
+        ],
+        [
+          -0.2783274199925357,
+          0.9581271485369136,
+          0.06727714706214724,
+          0.02455753575767916
+        ],
+        [
+          0.3581430590504509,
+          0.03853363259909114,
+          0.932871217485406,
+          0.04315438251398929
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "rgb": "inputs/scannetpp/07ff1c45bb/rgb/3.jpg"
+    },
+    {
+      "index": 2,
+      "target": false,
+      "image_size": [
+        960,
+        720
+      ],
+      "K_rgb": [
+        [
+          717.88,
+          0.0,
+          478.808
+        ],
+        [
+          0.0,
+          719.105,
+          361.0745
+        ],
+        [
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "T_target_from_camera": [
+        [
+          0.9807305503669306,
+          0.15841368011272908,
+          0.11433588032686337,
+          -0.4089104806656847
+        ],
+        [
+          -0.13737538247901462,
+          0.9753047511370238,
+          -0.17294116542423515,
+          -0.11605048751211244
+        ],
+        [
+          -0.13890857376606128,
+          0.1539017490566309,
+          0.9782733052534902,
+          0.29361817109418276
+        ],
+        [
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ]
+      ],
+      "rgb": "inputs/scannetpp/07ff1c45bb/rgb/4.jpg"
+    }
+  ]
+}

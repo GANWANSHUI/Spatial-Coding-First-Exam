@@ -1,0 +1,86 @@
+{
+  "rgb_size": [
+    1280,
+    720
+  ],
+  "depth_size": [
+    1280,
+    720
+  ],
+  "K_rgb": [
+    [
+      927.1697387695312,
+      0.0,
+      651.3150634765625
+    ],
+    [
+      0.0,
+      927.3668823242188,
+      349.621337890625
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "K_depth": [
+    [
+      927.1697387695312,
+      0.0,
+      651.3150634765625
+    ],
+    [
+      0.0,
+      927.3668823242188,
+      349.621337890625
+    ],
+    [
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "T_target_from_depth_camera": [
+    [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "target_frame_id": "0128",
+  "depth_kind": "camera_z_metres",
+  "renderer": {
+    "engine": "CYCLES",
+    "samples": 32,
+    "seed": 0,
+    "color_transform": "Standard",
+    "exposure": 0.0,
+    "gamma": 1.0,
+    "clip_start_m": 0.001,
+    "clip_end_m": 10000.0,
+    "geometry": "opaque evaluated meshes; explicit semantic_id on object or parent",
+    "frame": 1,
+    "units": "metres",
+    "world_frame": "OpenCV target RGB camera"
+  }
+}

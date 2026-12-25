@@ -1,0 +1,25 @@
+{
+  "source_files": [
+    "scene_0136/realsense/rgb/0128.png",
+    "scene_0136/realsense/rgb/0125.png",
+    "scene_0136/realsense/rgb/0131.png",
+    "scene_0136/realsense/rgb/0077.png",
+    "scene_0136/realsense/rgb/0166.png"
+  ],
+  "label": "scene_0136/realsense/label/0128.png",
+  "depth": "scene_0136/realsense/depth/0128.png",
+  "class_map": {
+    "0": 0,
+    "2": 8,
+    "5": 10,
+    "7": 7,
+    "11": 10,
+    "14": 22,
+    "17": 28,
+    "24": 13,
+    "36": 42,
+    "51": 47,
+    "54": 17,
+    "60": 41
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "rgb": "inputs/scannetpp/07ff1c45bb/rgb/0.jpg",
+  "depth": "evaluation/scannetpp/07ff1c45bb/depth_m.npy",
+  "semantic": "evaluation/scannetpp/07ff1c45bb/semantic_scannet20.png",
+  "depth_valid": "evaluation/scannetpp/07ff1c45bb/depth_valid.png",
+  "semantic_valid": "evaluation/scannetpp/07ff1c45bb/semantic_scannet20_valid.png",
+  "semantic_ignore_ids": [
+    0
+  ],
+  "semantic_version": "native-rgb-cleanup-v4",
+  "rgb_valid": "evaluation/scannetpp/07ff1c45bb/rgb_valid.png"
+}
